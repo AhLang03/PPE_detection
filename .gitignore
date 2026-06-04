@@ -1,0 +1,23 @@
+# Virtual environment
+Backend/.venv/
+Backend/.env
+
+# Frontend dependencies and build
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Static files
+Backend/static/
+
+# Test files
+Backend/test_camera.py
+Backend/test_detection.py
+Backend/test_model.py
+Backend/test_rtsp.py
+Backend/test.jpg
+Backend/convert_to_normal.py
+
+# Python cache
+__pycache__/
+*.pyc
